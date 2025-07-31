@@ -1,4 +1,4 @@
-👋 Hi, I’m Stanley Azi, a FullStack Engineer.
+👋 Hi, I’m Stanley Azi, a Software Engineer.
 
 💡 Fun fact: I'm a Frontend Engineering graduate from AltSchool Africa, and also a Computer Engineering graduate.
 
@@ -12,5 +12,5 @@
 
 ---
 
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=stan015&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent" alt="Stanley Azi's GitHub stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stan015&langs_count=8&layout=compact&hide_border=true&theme=transparent" alt="Stanley Azi's GitHub languages stats" /> |
+| <img align="center" src="https://github-readme-stats-si-8b841f8cb1f6.herokuapp.com/?username=stan015&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent" alt="Stanley Azi's GitHub stats" /> | <img align="center" src="https://github-readme-stats-si-8b841f8cb1f6.herokuapp.com/top-langs/?username=stan015&langs_count=8&layout=compact&hide_border=true&theme=transparent" alt="Stanley Azi's GitHub languages stats" /> |
 | ------------- | ------------- |
