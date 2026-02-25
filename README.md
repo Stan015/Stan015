@@ -1,12 +1,12 @@
 👋 Hi, I’m Stanley Azi, a Software Engineer.
 
-💡 Fun fact: I'm a Frontend Engineering graduate from AltSchool Africa, and also a Computer Engineering graduate.
+💡 Fun fact: I'm a Frontend Engineering graduate from AltSchool Africa and also a Computer Engineering graduate.
 
-👀 I walk through the path that leads to expert Frontend and Backend Development. <br>
-🌱 I'm currently playing around with JavaScript, TypeScript, Java, Spring, React, Vue, NextJS, NuxtJS, HTML, CSS, Tailwindcss and other relevant frameworks and libraries. My exceptional UI/graphic design skills have significantly improved navigability. <br>
-😊 I’m open to contributing to source projects, hackathons, internships, contracts, and full-time roles. <br>
-💼 Job interests: Software Engineer, Frontend Engineer, UI Engineer, or FullStack Engineer. <br>
-💞️ My primary goals are achieving projects, contributing to, and collaborating with other developers. <br>
+👀 I specialize in building scalable, production-grade Frontend systems while leveraging strong Backend fundamentals to deliver complete, high-performance solutions.<br>
+🌱 I actively build and ship applications using TypeScript, JavaScript, Java, Spring, React, NextJS, Vue, NuxtJS, HTML, CSS, Tailwind CSS, and modern tooling. I focus on clean architecture, performance optimization, accessibility, and maintainable UI systems.<br>
+😊 I’m open to contributing to Open Source projects, hackathons, contracts, and full-time roles.<br>
+💼 Job interests: Software Engineer, Frontend Engineer, UI Engineer, or FullStack Engineer.<br>
+💞️ My primary goals are building impactful products, collaborating with strong engineering teams, and continuously elevating system quality and user experience.
 
 📫 How to reach me?: [Gmail](mailto:azistanley17@gmail.com), [Twitter/X](http://twitter.com/@StanleyAzi), [LinkedIn](https://www.linkedin.com/in/stanleyazi/).
 
